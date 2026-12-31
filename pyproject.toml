@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "platonic-fisher-atlas"
+version = "0.2.0"
+description = "Estimate the diagonal empirical Fisher of target feature gains from donor activations."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.8", "numpy>=2"]
+
+[project.optional-dependencies]
+language = ["transformers>=5.25.1", "datasets>=5.0", "tokenizers", "pyarrow", "safetensors", "huggingface_hub"]
+vision = ["torchvision", "scipy", "timm>=1.0.30", "safetensors", "huggingface_hub"]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["platonic_fisher_atlas"]
+
+[tool.setuptools.package-data]
+platonic_fisher_atlas = ["manifest.json","prefixes.json"]
