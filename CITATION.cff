@@ -1,21 +1,23 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying paper if you use this software."
-title: "Platonic Fisher Atlases Enable Novel Applications of the Platonic Representation Hypothesis"
+message: Please cite the Platonic Fisher Atlas preprint.
+title: Platonic Fisher Atlases Enable Novel Applications of the Platonic Representation Hypothesis
 type: software
 authors:
+- family-names: Wiest
+  given-names: Davide
+- family-names: Ariq
+  given-names: Ahanaf Hasan
+repository-code: https://github.com/Axym-Labs/platonic-fisher-atlas
+version: 0.2.0
+preferred-citation:
+  type: article
+  title: Platonic Fisher Atlases Enable Novel Applications of the Platonic Representation Hypothesis
+  authors:
   - family-names: Wiest
     given-names: Davide
   - family-names: Ariq
     given-names: Ahanaf Hasan
-repository-code: "https://github.com/Axym-Labs/platonic-fisher-atlas"
-version: "0.2.0"
-preferred-citation:
-  type: unpublished
-  title: "Platonic Fisher Atlases Enable Novel Applications of the Platonic Representation Hypothesis"
-  authors:
-    - family-names: Wiest
-      given-names: Davide
-    - family-names: Ariq
-      given-names: Ahanaf Hasan
+  journal: Axym Labs preprint
+  status: preprint
   year: 2026
-  url: "https://axym.org/work/platonic-fisher-atlas/platonic-fisher-atlas.pdf"
+  url: https://axym.org/work/platonic-fisher-atlas/platonic-fisher-atlas.pdf

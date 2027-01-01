@@ -43,8 +43,8 @@ See [REPRODUCE.md](REPRODUCE.md) for environments, data sources, split definitio
 ```bibtex
 @misc{wiest2026platonic,
   author = {Wiest, Davide and Ariq, Ahanaf Hasan},
-  title  = {Platonic Fisher Atlases Enable Novel Applications
-            of the Platonic Representation Hypothesis},
+  title  = {{Platonic Fisher Atlases Enable Novel Applications
+             of the Platonic Representation Hypothesis}},
   year   = {2026},
   note   = {Preprint},
   url    = {https://axym.org/work/platonic-fisher-atlas/platonic-fisher-atlas.pdf}
